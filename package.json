@@ -1,0 +1,21 @@
+{
+  "name": "dybet",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview",
+    "api": "cd backend && npm start"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "description": "DYBET - Plateforme de paris sportifs professionnelle",
+  "author": "DYBET Team",
+  "license": "ISC"
+}
