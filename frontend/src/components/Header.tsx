@@ -19,7 +19,7 @@ const Header: React.FC = () => {
             {/* Navigation principale */}
             <nav className="hidden md:flex items-center space-x-6">
               <button className="flex items-center space-x-1 text-gray-300 hover:text-white transition-colors">
-                <Menu size={18} />
+                <MenuIcon size={18} />
                 <span>Menu</span>
               </button>
               
@@ -73,25 +73,25 @@ const Header: React.FC = () => {
           <div className="flex items-center space-x-4">
             {/* Sélecteur de langue */}
             <div className="flex items-center space-x-2 text-gray-300">
-              <Globe size={18} />
+              <GlobeIcon size={18} />
               <span className="hidden sm:inline">Français</span>
             </div>
 
             {/* Notifications */}
             <button className="relative p-2 text-gray-300 hover:text-white transition-colors">
-              <Bell size={20} />
+              <BellIcon size={20} />
               <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
             </button>
 
             {/* Boutons auth */}
             <div className="flex items-center space-x-3">
               <button className="btn-secondary flex items-center space-x-2">
-                <LogIn size={16} />
+                <LogInIcon size={16} />
                 <span>Connexion</span>
               </button>
               
               <button className="btn-primary flex items-center space-x-2">
-                <User size={16} />
+                <UserIcon size={16} />
                 <span>S'inscrire</span>
               </button>
             </div>

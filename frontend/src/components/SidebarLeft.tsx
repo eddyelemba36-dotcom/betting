@@ -1,5 +1,13 @@
 import React, { useState } from 'react';
-import { Search, ChevronDown, ChevronRight, Football, Basketball, Tennis, Volleyball } from 'lucide-react';
+import { 
+  Search as SearchIcon, 
+  ChevronDown as ChevronDownIcon, 
+  ChevronRight as ChevronRightIcon, 
+  Football as FootballIcon, 
+  Circle as BasketballIcon, 
+  Target as TennisIcon, 
+  CircleDot as VolleyballIcon 
+} from 'lucide-react';
 
 const SidebarLeft: React.FC = () => {
   const [expandedSports, setExpandedSports] = useState<Record<string, boolean>>({
@@ -17,7 +25,7 @@ const SidebarLeft: React.FC = () => {
 
   const sportsData = {
     football: {
-      icon: <Football size={18} />,
+      icon: <FootballIcon size={18} />,
       name: 'Football',
       leagues: [
         { id: 1, name: 'Clubs internationaux', matchCount: 42 },
@@ -32,7 +40,7 @@ const SidebarLeft: React.FC = () => {
       ]
     },
     basketball: {
-      icon: <Basketball size={18} />,
+      icon: <BasketballIcon size={18} />,
       name: 'Basketball',
       leagues: [
         { id: 10, name: 'NBA', matchCount: 15 },
@@ -40,7 +48,7 @@ const SidebarLeft: React.FC = () => {
       ]
     },
     tennis: {
-      icon: <Tennis size={18} />,
+      icon: <TennisIcon size={18} />,
       name: 'Tennis',
       leagues: [
         { id: 12, name: 'ATP Tour', matchCount: 6 },
@@ -48,7 +56,7 @@ const SidebarLeft: React.FC = () => {
       ]
     },
     volleyball: {
-      icon: <Volleyball size={18} />,
+      icon: <VolleyballIcon size={18} />,
       name: 'Volleyball',
       leagues: [
         { id: 14, name: 'Championnat National', matchCount: 3 },
@@ -62,7 +70,7 @@ const SidebarLeft: React.FC = () => {
         {/* Barre de recherche */}
         <div className="mb-6">
           <div className="relative">
-            <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" size={18} />
+            <SearchIcon className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" size={18} />
             <input
               type="text"
               placeholder="Rechercher un sport ou une ligue..."
@@ -87,9 +95,9 @@ const SidebarLeft: React.FC = () => {
                   <span className="font-medium text-gray-200">{sport.name}</span>
                 </div>
                 {expandedSports[key] ? (
-                  <ChevronDown size={18} className="text-gray-400" />
+                  <ChevronDownIcon size={18} className="text-gray-400" />
                 ) : (
-                  <ChevronRight size={18} className="text-gray-400" />
+                  <ChevronRightIcon size={18} className="text-gray-400" />
                 )}
               </button>
 

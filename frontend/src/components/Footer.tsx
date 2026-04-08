@@ -1,5 +1,13 @@
 import React from 'react';
-import { Facebook, Twitter, Instagram, Youtube, Shield, Lock, HelpCircle } from 'lucide-react';
+import { 
+  Facebook as FacebookIcon, 
+  Twitter as TwitterIcon, 
+  Instagram as InstagramIcon, 
+  Youtube as YoutubeIcon, 
+  Shield as ShieldIcon, 
+  Lock as LockIcon, 
+  HelpCircle as HelpCircleIcon 
+} from 'lucide-react';
 
 const Footer: React.FC = () => {
   return (
@@ -15,16 +23,16 @@ const Footer: React.FC = () => {
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Facebook size={20} />
+                <FacebookIcon size={20} />
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Twitter size={20} />
+                <TwitterIcon size={20} />
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Instagram size={20} />
+                <InstagramIcon size={20} />
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Youtube size={20} />
+                <YoutubeIcon size={20} />
               </a>
             </div>
           </div>
@@ -46,11 +54,11 @@ const Footer: React.FC = () => {
             <h3 className="text-white font-bold text-lg mb-4">Informations légales</h3>
             <ul className="space-y-2">
               <li><a href="#" className="text-gray-400 hover:text-white text-sm transition-colors flex items-center space-x-1">
-                <Shield size={14} />
+                <ShieldIcon size={14} />
                 <span>Conditions générales</span>
               </a></li>
               <li><a href="#" className="text-gray-400 hover:text-white text-sm transition-colors flex items-center space-x-1">
-                <Lock size={14} />
+                <LockIcon size={14} />
                 <span>Politique de confidentialité</span>
               </a></li>
               <li><a href="#" className="text-gray-400 hover:text-white text-sm transition-colors">Jeu responsable</a></li>
@@ -64,7 +72,7 @@ const Footer: React.FC = () => {
             <h3 className="text-white font-bold text-lg mb-4">Support</h3>
             <ul className="space-y-2">
               <li><a href="#" className="text-gray-400 hover:text-white text-sm transition-colors flex items-center space-x-1">
-                <HelpCircle size={14} />
+                <HelpCircleIcon size={14} />
                 <span>Centre d'aide</span>
               </a></li>
               <li><a href="#" className="text-gray-400 hover:text-white text-sm transition-colors">Contactez-nous</a></li>

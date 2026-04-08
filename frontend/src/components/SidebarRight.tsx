@@ -25,7 +25,7 @@ const SidebarRight: React.FC = () => {
         {/* En-tête */}
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-xl font-bold text-white flex items-center space-x-2">
-            <ShoppingCart size={20} />
+            <ShoppingCartIcon size={20} />
             <span>Coupon de paris</span>
           </h2>
           <span className="text-sm text-gray-400">{selections.length} sélection(s)</span>
@@ -44,7 +44,7 @@ const SidebarRight: React.FC = () => {
                   onClick={() => removeSelection(selection.id)}
                   className="text-gray-400 hover:text-white transition-colors"
                 >
-                  <X size={16} />
+                  <XIcon size={16} />
                 </button>
               </div>
               <div className="flex justify-between items-center">
@@ -62,7 +62,7 @@ const SidebarRight: React.FC = () => {
 
           {selections.length === 0 && (
             <div className="text-center py-8 text-gray-500 border-2 border-dashed border-gray-700 rounded-lg">
-              <ShoppingCart size={32} className="mx-auto mb-2" />
+              <ShoppingCartIcon size={32} className="mx-auto mb-2" />
               <p>Aucune sélection</p>
               <p className="text-sm mt-1">Cliquez sur les cotes pour ajouter des paris</p>
             </div>
@@ -107,13 +107,13 @@ const SidebarRight: React.FC = () => {
                 onClick={() => updateStake(stake - 100)}
                 className="w-8 h-8 flex items-center justify-center bg-gray-700 rounded hover:bg-gray-600"
               >
-                <Minus size={14} />
+                <MinusIcon size={14} />
               </button>
               <button
                 onClick={() => updateStake(stake + 100)}
                 className="w-8 h-8 flex items-center justify-center bg-gray-700 rounded hover:bg-gray-600"
               >
-                <Plus size={14} />
+                <PlusIcon size={14} />
               </button>
             </div>
           </div>
@@ -169,12 +169,12 @@ const SidebarRight: React.FC = () => {
           </button>
           
           <button className="w-full flex items-center justify-center space-x-2 btn-secondary py-3">
-            <Download size={16} />
+            <DownloadIcon size={16} />
             <span>Mes paris</span>
           </button>
           
           <button className="w-full flex items-center justify-center space-x-2 btn-secondary py-3">
-            <Calendar size={16} />
+            <CalendarIcon size={16} />
             <span>Historique</span>
           </button>
         </div>

@@ -89,7 +89,7 @@ const MatchTable: React.FC = () => {
           
           <div className="flex items-center space-x-3">
             <button className="flex items-center space-x-2 text-sm text-gray-300 hover:text-white">
-              <Filter size={16} />
+              <FilterIcon size={16} />
               <span>Filtres</span>
             </button>
             <div className="text-sm text-gray-400">
@@ -128,7 +128,7 @@ const MatchTable: React.FC = () => {
               <th className="table-header text-center">OVER</th>
               <th className="table-header text-center">UNDER</th>
               <th className="table-header text-center w-20">
-                <ChevronDown size={16} className="inline" />
+                <ChevronDownIcon size={16} className="inline" />
               </th>
             </tr>
           </thead>
@@ -147,7 +147,7 @@ const MatchTable: React.FC = () => {
                       <div className="font-medium text-white">{match.teamHome} vs {match.teamAway}</div>
                       <div className="flex items-center space-x-4 text-sm text-gray-400 mt-1">
                         <div className="flex items-center space-x-1">
-                          <Clock size={14} />
+                          <ClockIcon size={14} />
                           <span>{match.time}</span>
                         </div>
                         <div>ID: {match.matchId}</div>
@@ -221,7 +221,7 @@ const MatchTable: React.FC = () => {
                 {/* Colonne actions */}
                 <td className="table-cell text-center">
                   <button className="text-gray-400 hover:text-white transition-colors">
-                    <ChevronDown size={18} />
+                    <ChevronDownIcon size={18} />
                   </button>
                 </td>
               </tr>
